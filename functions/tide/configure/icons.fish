@@ -1,5 +1,6 @@
 tide_rosetta_icon 
 tide_aws_icon  # Actual aws glyph is harder to see
+tide_blood_icon blood
 tide_bun_icon 
 tide_character_icon ❯
 tide_character_vi_icon_default ❮
