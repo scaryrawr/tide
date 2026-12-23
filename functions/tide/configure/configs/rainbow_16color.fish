@@ -2,6 +2,8 @@ tide_rosetta_bg_color bryellow
 tide_rosetta_color brblack
 tide_aws_bg_color yellow
 tide_aws_color brblack
+tide_blood_bg_color red
+tide_blood_color black
 tide_bun_bg_color white
 tide_bun_color black
 tide_character_color brgreen
