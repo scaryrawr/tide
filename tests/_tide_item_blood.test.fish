@@ -25,8 +25,12 @@ _blood # CHECK:  0.0.19
 
 cd $tmpdir
 command rm package.blood
-mkdir .blood
-_blood # CHECK:  0.0.19
+mkdir -p .blood/bin
+_blood # CHECK:
+
+cd nested
+_blood # CHECK:
+cd $tmpdir
 
 command rm -r .blood
 touch workspace.blood
