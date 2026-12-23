@@ -5,7 +5,9 @@ function _blood
     _tide_decolor (_tide_item_blood)
 end
 
-set -lx tide_blood_icon blood
+mock blood --version "echo 'blood 0.0.19 (#54f5e63e, store vintage #c0ae8ad1)'"
+
+set -lx tide_blood_icon 
 set -lx tide_blood_bg_color red
 set -lx tide_blood_color black
 
@@ -15,19 +17,19 @@ cd $tmpdir
 _blood # CHECK:
 
 touch package.blood
-_blood # CHECK: blood
+_blood # CHECK:  0.0.19
 
 mkdir nested
 cd nested
-_blood # CHECK: blood
+_blood # CHECK:  0.0.19
 
 cd $tmpdir
 command rm package.blood
 mkdir .blood
-_blood # CHECK: blood
+_blood # CHECK:  0.0.19
 
 command rm -r .blood
 touch workspace.blood
-_blood # CHECK: blood
+_blood # CHECK:  0.0.19
 
 command rm -r $tmpdir
