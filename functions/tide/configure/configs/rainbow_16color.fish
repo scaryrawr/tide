@@ -4,7 +4,7 @@ tide_aws_bg_color yellow
 tide_aws_color brblack
 tide_blood_bg_color red
 tide_blood_color black
-tide_bun_bg_color white
+tide_bun_bg_color cyan
 tide_bun_color black
 tide_character_color brgreen
 tide_character_color_failure brred
@@ -69,7 +69,7 @@ tide_python_bg_color brblack
 tide_python_color cyan
 tide_ruby_bg_color red
 tide_ruby_color black
-tide_rustc_bg_color red
+tide_rustc_bg_color yellow
 tide_rustc_color black
 tide_shlvl_bg_color yellow
 tide_shlvl_color black
